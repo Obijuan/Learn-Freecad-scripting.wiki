@@ -28,3 +28,6 @@ Vamos a activar también la **ventana de informes** (Report). Pinchamos en **Vie
 
 ![](https://github.com/Obijuan/Learn-Freecad-scripting/blob/main/wiki/Log/images/2026-09-03-img-06-report.png)  
 
+En el lateral aparece la pestaña de los informes (report)
+
+![](https://github.com/Obijuan/Learn-Freecad-scripting/blob/main/wiki/Log/images/2026-09-03-img-07-report.png)  
