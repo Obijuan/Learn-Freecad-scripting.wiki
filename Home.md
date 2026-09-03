@@ -31,3 +31,22 @@ Vamos a activar también la **ventana de informes** (Report). Pinchamos en **Vie
 En el lateral aparece la pestaña de los informes (report)
 
 ![](https://github.com/Obijuan/Learn-Freecad-scripting/blob/main/wiki/Log/images/2026-09-03-img-07-report.png)  
+
+En el editor escribimos el código del programa:
+
+* **01-print.FCMacro**
+
+```python
+import FreeCAD
+
+# -- Imprimir mensaje en la consola
+FreeCAD.Console.PrintMessage("Holiiii\n")
+```
+
+![](https://github.com/Obijuan/Learn-Freecad-scripting/blob/main/wiki/Log/images/2026-09-03-img-08-prog-1.png)  
+
+Para ejecutarlo pinchamos en **Macro/Execute macro** o pulsamos **Ctrl-F6** directamente
+
+![](https://github.com/Obijuan/Learn-Freecad-scripting/blob/main/wiki/Log/images/2026-09-03-img-09-prog-2.png)  
+
+
