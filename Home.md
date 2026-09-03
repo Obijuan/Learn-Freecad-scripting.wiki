@@ -24,6 +24,7 @@ Se abre **el editor de python**. Ahí es donde vamos a escribir nuestros scripts
 
 ![](https://github.com/Obijuan/Learn-Freecad-scripting/blob/main/wiki/Log/images/2026-09-03-img-05-editor.png)  
 
+Vamos a activar también la **ventana de informes** (Report). Pinchamos en **View/Panels/Report View**
 
-
+![](https://github.com/Obijuan/Learn-Freecad-scripting/blob/main/wiki/Log/images/2026-09-03-img-06-report.png)  
 
