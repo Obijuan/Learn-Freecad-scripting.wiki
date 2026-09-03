@@ -56,3 +56,6 @@ En el panel **report** vemos el mensaje `Holiiii\n`
 La ventana de report se borra pinchando con el botón derecho y seleccionando la opción **Clear**
 
 ![](https://github.com/Obijuan/Learn-Freecad-scripting/blob/main/wiki/Log/images/2026-09-03-img-11-clear.png)  
+
+## Ejemplo 2: Más impresiones en la consola
+
