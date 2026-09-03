@@ -16,4 +16,9 @@ Y luego en **Create**
 
 ![](https://github.com/Obijuan/Learn-Freecad-scripting/blob/main/wiki/Log/images/2026-09-03-img-03-macro.png)  
 
+Escribimos el **nombre del scrip**t y pinchamos en **OK**
+
+![](https://github.com/Obijuan/Learn-Freecad-scripting/blob/main/wiki/Log/images/2026-09-03-img-04-macro.png)  
+
+
 
