@@ -59,3 +59,21 @@ La ventana de report se borra pinchando con el botón derecho y seleccionando la
 
 ## Ejemplo 2: Más impresiones en la consola
 
+Para acceder con más facilidad al módulo FreeCAD usamos el alias `fc`. Para acceder a la función `FreeCAD.Console.PrintMessage` utilizamos `message`
+
+```python
+import FreeCAD as fc
+
+# -- Alias para imprimir mensajes en la consola
+message = fc.Console.PrintMessage
+
+# -- Impresion de mensajes en la consola
+message("Mensaje 1\n")
+message("Mensaje 2\n")
+message("Fin...\n")
+```
+Este es el resultado al ejecutarlo:
+
+![](https://github.com/Obijuan/Learn-Freecad-scripting/blob/main/wiki/Log/images/2026-09-03-img-12-print-msg.png)  
+
+
