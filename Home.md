@@ -49,4 +49,6 @@ Para ejecutarlo pinchamos en **Macro/Execute macro** o pulsamos **Ctrl-F6** dire
 
 ![](https://github.com/Obijuan/Learn-Freecad-scripting/blob/main/wiki/Log/images/2026-09-03-img-09-prog-2.png)  
 
+En el panel **report** vemos el mensaje `Holiiii\n`
 
+![](https://github.com/Obijuan/Learn-Freecad-scripting/blob/main/wiki/Log/images/2026-09-03-img-10-prog-3.png)  
