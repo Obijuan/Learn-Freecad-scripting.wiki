@@ -76,4 +76,20 @@ Este es el resultado al ejecutarlo:
 
 ![](https://github.com/Obijuan/Learn-Freecad-scripting/blob/main/wiki/Log/images/2026-09-03-img-12-print-msg.png)  
 
+## Ejemplo 3: Creando un cilindro
+
+ 🚧 TODO 🚧
+
+```python
+import Part
+
+print("cylinder-1-example!!!!")
+
+# -- Crear un cilindro: Radio de 20 mm, altura de 3 mm
+cyl = Part.makeCylinder(20, 3)
+
+# Mostrarlo en la interfaz gráfica 3D
+# Si no hay un documento activo, lo crea
+Part.show(cyl)
+```
 
