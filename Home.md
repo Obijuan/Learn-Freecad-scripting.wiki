@@ -20,5 +20,10 @@ Escribimos el **nombre del scrip**t y pinchamos en **OK**
 
 ![](https://github.com/Obijuan/Learn-Freecad-scripting/blob/main/wiki/Log/images/2026-09-03-img-04-macro.png)  
 
+Se abre **el editor de python**. Ahí es donde vamos a escribir nuestros scripts de python, y a ejecutarlo. Por defecto se asigna la extensión **FCMacro**
+
+![](https://github.com/Obijuan/Learn-Freecad-scripting/blob/main/wiki/Log/images/2026-09-03-img-05-editor.png)  
+
+
 
 
