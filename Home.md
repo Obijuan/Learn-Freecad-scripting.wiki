@@ -93,3 +93,6 @@ cyl = Part.makeCylinder(20, 3)
 Part.show(cyl)
 ```
 
+* https://wiki.freecad.org/FreeCAD_Scripting_Basics
+
+
