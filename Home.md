@@ -6,4 +6,7 @@ Pruebas y experimentos para prender Scripting en Freecad...
 
 Empezamos con el "hola mundo". Arrancamos FreeCAD
 
+![](https://github.com/Obijuan/Learn-Freecad-scripting/blob/main/wiki/Log/images/2026-09-03-img-01-start.png)  
+
+
 
