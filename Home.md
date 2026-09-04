@@ -94,5 +94,7 @@ Part.show(cyl)
 ```
 
 * https://wiki.freecad.org/FreeCAD_Scripting_Basics
+* https://github.com/Obijuan/Freecad-utils
+
 
 
